@@ -11,7 +11,9 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy all source code
-COPY . .
+COPY . . 
+# copy <source> <destionation = WORKDIR (incase not mentioned then)>
+# example: COPY . /app (if WORKDIR not set to /app)
 
 # Run main script
 CMD ["python", "app.py"]

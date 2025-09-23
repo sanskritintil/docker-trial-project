@@ -1,0 +1,9 @@
+services: 
+  new_container:
+   #image: nginx
+   build:
+     context: .
+   ports:
+   # to define list in yml use -
+    - 8000:8000
+    
